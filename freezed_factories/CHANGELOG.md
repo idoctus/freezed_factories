@@ -1,3 +1,7 @@
+## 3.1.1
+
+- Support analyzer 14, freezed 4 and build 5 alongside the previous ranges.
+
 ## 3.1.0
 
 - Updated minimum SDK requirement to >=3.10.3

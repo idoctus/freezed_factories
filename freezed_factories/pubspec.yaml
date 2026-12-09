@@ -1,6 +1,6 @@
 name: freezed_factories
 description: "Create test factories for your Freezed classes easily"
-version: 3.1.0
+version: 3.1.1
 repository: https://github.com/idoctus/freezed_factories
 issue_tracker: https://github.com/idoctus/freezed_factories/issues
 
@@ -8,10 +8,10 @@ environment:
   sdk: ">=3.10.3 <4.0.0"
 
 dependencies:
-  analyzer: ^8.4.0
-  build: ^4.0.3
+  analyzer: ">=8.4.0 <15.0.0"
+  build: ">=4.0.3 <6.0.0"
   source_gen: ^4.1.1
-  freezed: ^3.2.3
+  freezed: ">=3.2.3 <5.0.0"
   freezed_factories_annotation: ^3.1.0
 
 dev_dependencies:
